@@ -1,6 +1,6 @@
 Credit cards and PayPal are both payment methods, but each one processes a payment in its own way. How do you make every payment type follow the same structure, and make sure no class forgets its own ProcessPayment method? In this lesson, you learn C# abstract classes and abstract methods, step by step, by building a real (simulated) payment processing system in VS Code.
 
-This is episode 23 of the Complete C# Course for Beginners on ITHubCoding. It continues from episode 22, Method Overloading vs Method Overriding, and builds on episode 21, C# Polymorphism: https://www.youtube.com/watch?v=Bkaq-nusiJM
+This is episode 23 of the Complete C# Course for Beginners on ITHubCoding. It continues from episode 22, Method Overloading vs Method Overriding: https://www.youtube.com/watch?v=Rsf4izeOpw8 and builds on episode 21, C# Polymorphism: https://www.youtube.com/watch?v=Bkaq-nusiJM
 The full course is in the playlist.
 
 WHAT YOU WILL LEARN

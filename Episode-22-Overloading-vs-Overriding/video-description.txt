@@ -57,7 +57,7 @@ Member overloading guidelines: https://learn.microsoft.com/dotnet/standard/desig
 
 NOTES
 • Recorded with .NET SDK 10.0.114 and VS Code on Linux. The code works the same on Windows and macOS.
-• The typing, every build, and every run are real. Build waits and file switching are shown at 1.5–4×, always marked on screen with a speed badge.
+• The typing, every build, and every run are real. Build waits and file switching are shown at 1.5–3×, always marked on screen with a speed badge.
 • The two mistakes made in VS Code are intentional and undone right away. The slides about forgetting virtual, forgetting override, parameter types and order, and a call with four arguments show real builds and runs of small experiments made off camera.
 • The narration uses a computer-generated (neural text-to-speech) voice. The background music is original, made for this video.
 

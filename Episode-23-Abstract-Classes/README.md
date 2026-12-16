@@ -2,7 +2,7 @@
 
 **Playlist:** Complete C# Course for Beginners · **Channel:** [ITHubCoding](https://www.youtube.com/@ithubcoding)
 
-[⬅ Episode 22](../Episode-22-Overloading-vs-Overriding/) · [All episodes](../README.md) · [Episode 25 ➡](../Episode-25-Abstract-Class-vs-Interface/)
+[⬅ Episode 22](../Episode-22-Overloading-vs-Overriding/) · [All episodes](../README.md) · [Episode 24 ➡](../Episode-24-Interfaces/)
 
 Credit cards and PayPal are both payment methods, but each one processes a payment in its own way. How do you make
 every payment type follow the same structure, and make sure no class forgets its own `ProcessPayment()`? In this
@@ -318,4 +318,4 @@ The full YouTube description of this video (chapters, official links, notes) is 
 
 ---
 
-[⬅ Episode 22](../Episode-22-Overloading-vs-Overriding/) · [All episodes](../README.md) · [Episode 25 ➡](../Episode-25-Abstract-Class-vs-Interface/)
+[⬅ Episode 22](../Episode-22-Overloading-vs-Overriding/) · [All episodes](../README.md) · [Episode 24 ➡](../Episode-24-Interfaces/)

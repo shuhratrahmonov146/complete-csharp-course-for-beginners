@@ -1,0 +1,58 @@
+Email, SMS, and push notifications work very differently, but our application needs one simple way to send a notification. In this lesson, you learn C# interfaces: a contract that says WHAT a class must do, without deciding HOW. We build a real NotificationSystem console app in VS Code, step by step: one interface, three classes that implement it, and one loop that sends the same message through all of them.
+
+This is episode 24 of the Complete C# Course for Beginners on ITHubCoding. It continues from episode 23, C# Abstract Classes. The full course is in the playlist.
+
+WHAT YOU WILL LEARN
+• What an interface is: a contract (what, not how)
+• Declaring an interface: public interface INotificationService, and the I naming convention
+• Interface members: void SendNotification(string message); with no method body
+• Implementing an interface with a colon, and why the build fails with error CS0535
+• One interface, three different implementations: email, SMS, and push
+• Interface-typed variables, a List of INotificationService, and a foreach loop (interface polymorphism)
+• A class can implement many interfaces, but has only one base class (error CS1721)
+• Common mistakes: a misspelled method, the wrong parameter type, a missing public (CS0737), and new on an interface (CS0144)
+• Interface vs abstract class: a first comparison (Episode 25 goes into detail)
+
+CHAPTERS
+0:00 Preview: three notifications, one interface
+1:11 The problem: one message, three channels
+1:56 What is an interface? A contract
+3:43 Create the INotificationService interface
+4:42 Implement the interface (error CS0535)
+6:43 SMS and push: three implementations
+7:54 Interface polymorphism: List and foreach
+9:19 A class can implement multiple interfaces
+10:02 Common mistakes (CS0535, CS0737, CS0144, the I prefix)
+12:21 Interface vs abstract class: a first look
+13:19 Recap + coding challenge
+
+THE PROGRAM
+NotificationSystem has an interface, INotificationService (Interfaces folder), and three classes that implement it: EmailNotificationService, SmsNotificationService, and PushNotificationService (Services folder). Program.cs puts all three in one list and calls SendNotification on each one. The notifications are local simulations: nothing is sent to a real server or phone. The real output:
+Email notification sent: Your order has been confirmed.
+SMS notification sent: Your order has been confirmed.
+Push notification sent: Your order has been confirmed.
+
+YOUR CHALLENGE
+Create an interface called IPaymentMethod with a method named ProcessPayment(). Then create two classes: CreditCardPayment and PayPalPayment. Implement the interface in both classes. Finally, create a List of IPaymentMethod and process each payment using a foreach loop. Details are in the pinned comment.
+
+SOURCE CODE
+The full code of this episode, explained step by step, with the challenge solution and automated tests:
+https://github.com/shuhratrahmonov146/complete-csharp-course-for-beginners/tree/main/Episode-24-Interfaces
+
+OFFICIAL DOCUMENTATION
+Interfaces: define behavior for multiple types: https://learn.microsoft.com/dotnet/csharp/fundamentals/types/interfaces
+The interface keyword: https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/interface
+Polymorphism: https://learn.microsoft.com/dotnet/csharp/fundamentals/object-oriented/polymorphism
+Interface implementation errors (CS0535, CS0737): https://learn.microsoft.com/dotnet/csharp/language-reference/compiler-messages/interface-implementation-errors
+Naming rules and conventions (the I prefix): https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/identifier-names
+The abstract keyword: https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/abstract
+
+NOTES
+• Recorded with .NET SDK 10.0.114 and VS Code on Linux. The code works the same on Windows and macOS.
+• The typing, every build, and every run are real. Build waits and file switching are shown at 1.5–4×, always marked on screen with a speed badge.
+• The mistakes made in VS Code are intentional and undone right away. The slides about two interfaces, a base class with interfaces, the wrong parameter type, a missing public, and an interface without the I show real builds and runs of small experiments made off camera.
+• The narration uses a computer-generated (neural text-to-speech) voice. The background music is original, made for this video.
+
+Share your challenge solution in the comments!
+
+#csharp #dotnet #programming
