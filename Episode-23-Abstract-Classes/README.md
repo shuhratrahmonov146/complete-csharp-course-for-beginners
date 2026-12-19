@@ -2,6 +2,8 @@
 
 **Playlist:** Complete C# Course for Beginners · **Channel:** [ITHubCoding](https://www.youtube.com/@ithubcoding)
 
+▶ **Watch the video:** https://www.youtube.com/watch?v=6gy9aZlWi1o
+
 [⬅ Episode 22](../Episode-22-Overloading-vs-Overriding/) · [All episodes](../README.md) · [Episode 24 ➡](../Episode-24-Interfaces/)
 
 Credit cards and PayPal are both payment methods, but each one processes a payment in its own way. How do you make
