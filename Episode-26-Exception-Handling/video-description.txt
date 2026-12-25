@@ -1,0 +1,77 @@
+What happens when a user types abc where your program expects a number? Without exception handling, your C# program crashes. In this lesson, we build a real BankAccountSystem in VS Code, watch it really crash, learn to read the crash message, and then fix it step by step with try, catch, and finally, and our own InsufficientFundsException class.
+
+This is episode 26 of the Complete C# Course for Beginners on ITHubCoding. We keep building our object-oriented skills: a class now reports problems with exceptions. It continues from episode 25 (abstract classes vs interfaces) and episode 24 (interfaces). The full course is in the playlist.
+Episode 25: https://www.youtube.com/watch?v=jkr49GnPP2k
+Episode 24: https://www.youtube.com/watch?v=HRhOJEZ1Ddc
+
+WHAT YOU WILL LEARN
+• What an exception is, and why printing a message is not enough
+• throw: how a class reports a problem (ArgumentException for an amount of zero or less)
+• A real unhandled exception (FormatException), and how to read the crash: type, message, line
+• try and catch: handle one type of problem, and keep the program running
+• How an exception travels up from a method to its caller
+• Your own exception class: InsufficientFundsException : Exception
+• Catch order: specific first, Exception last (CS0160 when the general catch comes first)
+• finally: code that always runs
+• TryParse or try/catch: which one to use when
+• Common mistakes: an empty catch block, and forgetting : Exception
+
+CHAPTERS
+0:00 Crash vs handled: the preview
+1:04 What is an exception?
+1:50 Build the BankAccount class (throw)
+3:06 A real crash and how to read it
+4:24 try and catch
+6:25 Your own exception class
+8:32 Catch order (CS0160)
+9:55 finally
+10:42 TryParse or try/catch?
+11:37 Common mistakes
+12:35 Recap + coding challenge
+
+THE PROGRAM
+BankAccountSystem: a BankAccount with a starting balance of 120.50 USD. Withdraw throws an ArgumentException for an amount of zero or less, and our InsufficientFundsException when the balance is too low. Program.cs reads the amount, catches each problem, and shows the balance in finally. Real output:
+Balance: 120.50 USD
+Amount to withdraw: 20
+Withdrew 20.00 USD.
+Balance: 100.50 USD
+
+Balance: 120.50 USD
+Amount to withdraw: abc
+Please enter a number.
+Balance: 120.50 USD
+
+Balance: 120.50 USD
+Amount to withdraw: 500
+Declined: Not enough money for 500.00 USD.
+Balance: 120.50 USD
+
+YOUR CHALLENGE
+Build a small store checkout.
+Create OutOfStockException, which inherits from Exception.
+Give a Product class (Name, Price, Stock) a Buy(quantity) method that throws an ArgumentException when the quantity is zero or less, and your OutOfStockException when there isn't enough stock.
+Read the quantity with int.TryParse.
+Catch both exceptions in the right order, with Exception last, and use finally to print the stock that is left.
+Try to solve it on your own first!
+
+SOURCE CODE
+The full code of this episode, with the challenge solution and automated tests:
+https://github.com/shuhratrahmonov146/complete-csharp-course-for-beginners/tree/main/Episode-26-Exception-Handling
+
+OFFICIAL DOCUMENTATION
+Exceptions and exception handling: https://learn.microsoft.com/dotnet/csharp/fundamentals/exceptions/
+Exception-handling statements: throw, try-catch, try-finally: https://learn.microsoft.com/dotnet/csharp/language-reference/statements/exception-handling-statements
+Creating and throwing exceptions: https://learn.microsoft.com/dotnet/csharp/fundamentals/exceptions/creating-and-throwing-exceptions
+How to create user-defined exceptions: https://learn.microsoft.com/dotnet/standard/exceptions/how-to-create-user-defined-exceptions
+Best practices for exceptions: https://learn.microsoft.com/dotnet/standard/exceptions/best-practices-for-exceptions
+decimal.TryParse: https://learn.microsoft.com/dotnet/api/system.decimal.tryparse
+
+NOTES
+• Recorded with .NET SDK 10.0.116 and VS Code on Linux. The code works the same on Windows and macOS.
+• The typing, every build, every run and every crash in VS Code are real. Build waits and file switching are shown at 1.5–4×, always marked on screen with a speed badge.
+• The CS0160 mistake is intentional and fixed right away. The slides marked "tested off camera" show real builds and runs of small experiments (a Withdraw that only prints a message, TryParse, an empty catch block, an exception class without : Exception, the exception base classes).
+• The narration uses a computer-generated (neural text-to-speech) voice. The background music is original, made for this video.
+
+Share your challenge solution in the comments!
+
+#csharp #dotnet #programming

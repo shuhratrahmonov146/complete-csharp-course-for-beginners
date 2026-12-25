@@ -4,7 +4,7 @@
 
 ▶ **Watch the video:** https://www.youtube.com/watch?v=jkr49GnPP2k
 
-[⬅ Episode 24](../Episode-24-Interfaces/) · [All episodes](../README.md) · Next episode: coming soon
+[⬅ Episode 24](../Episode-24-Interfaces/) · [All episodes](../README.md) · [Episode 26 ➡](../Episode-26-Exception-Handling/)
 
 Abstract class or interface? Both describe what other classes must do, so beginners often ask what the real
 difference is. In this video we build an online store payment system: an abstract `PaymentMethod` base class for what
@@ -483,4 +483,4 @@ The full YouTube description of this video (chapters, official links, notes) is 
 
 ---
 
-[⬅ Episode 24](../Episode-24-Interfaces/) · [All episodes](../README.md) · Next episode: coming soon
+[⬅ Episode 24](../Episode-24-Interfaces/) · [All episodes](../README.md) · [Episode 26 ➡](../Episode-26-Exception-Handling/)

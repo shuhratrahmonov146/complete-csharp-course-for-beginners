@@ -11,10 +11,11 @@ Every video has its **own folder**. In each folder you find:
 - the full **video description** (`video-description.txt`) with chapters and official links
 
 The course starts very easy (install .NET, print one line) and every episode adds a little more code.
-By Episode 25 you build menu apps, a number guessing game, programs that work with arrays, lists, and dictionaries, your own
+By Episode 26 you build menu apps, a number guessing game, programs that work with arrays, lists, and dictionaries, your own
 classes, classes that protect their data, classes that reuse code through inheritance, one method call that behaves
 differently for each object (polymorphism), methods that share one name (overloading) or replace an inherited version
-(overriding), and a payment system that combines an abstract class with interfaces.
+(overriding), a payment system that combines an abstract class with interfaces, and a bank account app that reports
+problems with exceptions and handles them with `try`, `catch`, and `finally`.
 
 ---
 
@@ -47,6 +48,7 @@ differently for each object (polymorphism), methods that share one name (overloa
 | 23 | [C# Abstract Classes Explained for Beginners — Build a Real Payment System](https://www.youtube.com/watch?v=6gy9aZlWi1o) | `abstract class`, `abstract` methods, `override`, one `List<PaymentMethod>` | PaymentProcessingSystem | [Episode-23](Episode-23-Abstract-Classes/) |
 | 24 | [C# Interfaces Explained for Beginners — Build a Real Notification System](https://www.youtube.com/watch?v=HRhOJEZ1Ddc) | `interface`, implementing a contract, one `List<INotificationService>`, several interfaces | NotificationSystem | [Episode-24](Episode-24-Interfaces/) |
 | 25 | [C# Abstract Classes vs Interfaces Explained — When Should You Use Each?](https://www.youtube.com/watch?v=jkr49GnPP2k) | `abstract class` vs `interface`, one base class and two interfaces, `is` | EcommercePaymentSystem | [Episode-25](Episode-25-Abstract-Class-vs-Interface/) |
+| 26 | C# Exception Handling Explained for Beginners — try, catch, and finally with a Real Project (coming soon) | `try`, `catch`, `finally`, `throw`, your own exception class, catch order | BankAccountSystem | [Episode-26](Episode-26-Exception-Handling/) |
 
 Click a title to watch the video on YouTube.
 Episode 01 and Episode 02 use the same Hello World project, so its code is in the Episode 02 folder.
@@ -63,6 +65,7 @@ New episodes are added here when they are published.
 | 5. Collections | 14–16 | store many values in arrays and lists, find values by key in a dictionary, and loop through them |
 | 6. Objects | 17–22 | define your own classes, create objects with their own data, initialize them with constructors, protect that data, reuse code with inheritance, let each object run its own version of a method, and tell overloading from overriding |
 | 7. Abstraction | 23–25 | define a common structure with an abstract class, describe what a class can do with an interface, and choose between an abstract class (what an object is) and interfaces (what an object can do) |
+| 8. Handling errors | 26 | report a problem with `throw`, handle it with `try`/`catch`/`finally` instead of crashing, and create your own exception class |
 
 ---
 
@@ -114,7 +117,7 @@ complete-csharp-course-for-beginners/
 
 Every project in this repository was built and run with the .NET SDK 10.0.114:
 
-- **67 projects** build with **0 warnings and 0 errors**
+- **70 projects** build with **0 warnings and 0 errors**
 - every example output in the READMEs is real output, copied from an actual run of the program
 - the Episode 15 tests pass (18 of 18): `cd Episode-15-Lists/ShoppingListManager.Tests && dotnet test`
 - the Episode 16 tests pass (25 of 25): `cd Episode-16-Dictionaries/StudentLookup.Tests && dotnet test`
@@ -127,6 +130,7 @@ Every project in this repository was built and run with the .NET SDK 10.0.114:
 - the Episode 23 tests pass (17 of 17): `cd Episode-23-Abstract-Classes/PaymentProcessingSystem.Tests && dotnet test`
 - the Episode 24 tests pass (18 of 18): `cd Episode-24-Interfaces/NotificationSystem.Tests && dotnet test`
 - the Episode 25 tests pass (21 of 21): `cd Episode-25-Abstract-Class-vs-Interface/EcommercePaymentSystem.Tests && dotnet test`
+- the Episode 26 tests pass (26 of 26): `cd Episode-26-Exception-Handling/BankAccountSystem.Tests && dotnet test`
 
 ## Learn better
 
