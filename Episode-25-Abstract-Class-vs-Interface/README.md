@@ -2,6 +2,8 @@
 
 **Playlist:** Complete C# Course for Beginners · **Channel:** [ITHubCoding](https://www.youtube.com/@ithubcoding)
 
+▶ **Watch the video:** https://www.youtube.com/watch?v=jkr49GnPP2k
+
 [⬅ Episode 24](../Episode-24-Interfaces/) · [All episodes](../README.md) · Next episode: coming soon
 
 Abstract class or interface? Both describe what other classes must do, so beginners often ask what the real

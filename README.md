@@ -45,8 +45,8 @@ differently for each object (polymorphism), methods that share one name (overloa
 | 21 | [C# Polymorphism Explained for Beginners — One Method, Different Behaviors](https://www.youtube.com/watch?v=Bkaq-nusiJM) | `virtual`, `override`, one `List<Employee>`, runtime polymorphism | EmployeePayrollSystem | [Episode-21](Episode-21-Polymorphism/) |
 | 22 | [C# Method Overloading vs Overriding Explained for Beginners](https://www.youtube.com/watch?v=Rsf4izeOpw8) | same name + different parameter lists vs. `virtual` + `override`, compile time vs. runtime | EmployeeManagementSystem | [Episode-22](Episode-22-Overloading-vs-Overriding/) |
 | 23 | [C# Abstract Classes Explained for Beginners — Build a Real Payment System](https://www.youtube.com/watch?v=6gy9aZlWi1o) | `abstract class`, `abstract` methods, `override`, one `List<PaymentMethod>` | PaymentProcessingSystem | [Episode-23](Episode-23-Abstract-Classes/) |
-| 24 | C# Interfaces Explained for Beginners — Build a Real Notification System (coming soon) | `interface`, implementing a contract, one `List<INotificationService>`, several interfaces | NotificationSystem | [Episode-24](Episode-24-Interfaces/) |
-| 25 | C# Abstract Classes vs Interfaces Explained — When Should You Use Each? (coming soon) | `abstract class` vs `interface`, one base class and two interfaces, `is` | EcommercePaymentSystem | [Episode-25](Episode-25-Abstract-Class-vs-Interface/) |
+| 24 | [C# Interfaces Explained for Beginners — Build a Real Notification System](https://www.youtube.com/watch?v=HRhOJEZ1Ddc) | `interface`, implementing a contract, one `List<INotificationService>`, several interfaces | NotificationSystem | [Episode-24](Episode-24-Interfaces/) |
+| 25 | [C# Abstract Classes vs Interfaces Explained — When Should You Use Each?](https://www.youtube.com/watch?v=jkr49GnPP2k) | `abstract class` vs `interface`, one base class and two interfaces, `is` | EcommercePaymentSystem | [Episode-25](Episode-25-Abstract-Class-vs-Interface/) |
 
 Click a title to watch the video on YouTube.
 Episode 01 and Episode 02 use the same Hello World project, so its code is in the Episode 02 folder.

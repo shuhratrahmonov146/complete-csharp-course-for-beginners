@@ -2,6 +2,8 @@
 
 **Playlist:** Complete C# Course for Beginners · **Channel:** [ITHubCoding](https://www.youtube.com/@ithubcoding)
 
+▶ **Watch the video:** https://www.youtube.com/watch?v=HRhOJEZ1Ddc
+
 [⬅ Episode 23](../Episode-23-Abstract-Classes/) · [All episodes](../README.md) · [Episode 25 ➡](../Episode-25-Abstract-Class-vs-Interface/)
 
 Email, SMS and push notifications work very differently, but an application needs **one** simple way to send a
